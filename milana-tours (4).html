@@ -1,0 +1,1243 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+<title>Budget, Midrange & Luxury Safaris | Milana Tours and Safaris</title>
+<meta name="description" content="Kenya Inbound and Outbound travel company that offers exclusive and intimate travel experiences ranging from Budget, Mid-range and Luxury in Africa.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600;9..144,700&family=Inter:wght@400;500;600;700&family=Big+Shoulders+Text:wght@600;700&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --forest:#16261C;
+    --forest-2:#1F3324;
+    --cream:#F6F1E3;
+    --cream-2:#EFE7D2;
+    --gold:#C89B3C;
+    --gold-2:#E4C271;
+    --terracotta:#B5502F;
+    --ink:#20241C;
+    --ink-soft:#5C6156;
+    --line:rgba(22,38,28,0.14);
+    --shadow: 0 18px 40px rgba(22,38,28,0.16);
+    --radius: 4px;
+  }
+  *{box-sizing:border-box;}
+  html{scroll-behavior:smooth;}
+  body{
+    margin:0;
+    background:var(--cream);
+    color:var(--ink);
+    font-family:'Inter',sans-serif;
+    font-size:16px;
+    line-height:1.55;
+  }
+  h1,h2,h3,h4{
+    font-family:'Fraunces',serif;
+    margin:0;
+    font-weight:600;
+    letter-spacing:-0.01em;
+  }
+  .eyebrow{
+    font-family:'Big Shoulders Text',sans-serif;
+    text-transform:uppercase;
+    letter-spacing:0.16em;
+    font-size:12.5px;
+    font-weight:700;
+    color:var(--gold);
+  }
+  a{color:inherit; text-decoration:none;}
+  img{max-width:100%; display:block;}
+  ul{margin:0; padding:0; list-style:none;}
+  button{font-family:inherit; cursor:pointer;}
+  .wrap{max-width:1240px; margin:0 auto; padding:0 28px;}
+
+  /* ===== Track divider (signature element) ===== */
+  .trail{
+    height:34px;
+    background-image: radial-gradient(circle, var(--gold) 2.5px, transparent 2.6px);
+    background-size: 26px 26px;
+    background-position: center;
+    opacity:0.55;
+    margin: 0 auto;
+  }
+  .trail.dark{opacity:0.35;}
+
+  /* ===== Top bar ===== */
+  .topbar{
+    background:var(--forest);
+    color:var(--cream-2);
+    font-size:13px;
+  }
+  .topbar .wrap{
+    display:flex; justify-content:space-between; align-items:center;
+    padding-top:9px; padding-bottom:9px;
+    gap:16px;
+    flex-wrap:wrap;
+  }
+  .topbar .left{display:flex; gap:22px; align-items:center; flex-wrap:wrap;}
+  .topbar .left span{opacity:0.75;}
+  .topbar .right{display:flex; gap:18px; align-items:center;}
+  .topbar a:hover{color:var(--gold-2);}
+  .social-row{display:flex; gap:12px;}
+  .social-row a{
+    width:26px; height:26px; border:1px solid rgba(246,241,227,0.3);
+    border-radius:50%; display:flex; align-items:center; justify-content:center;
+  }
+  .social-row a:hover{border-color:var(--gold-2); color:var(--gold-2);}
+  .social-row svg{width:12px; height:12px; fill:currentColor;}
+
+  /* ===== Header / nav ===== */
+  header.site{
+    background:var(--cream);
+    position:sticky; top:0; z-index:100;
+    border-bottom:1px solid var(--line);
+  }
+  .nav-row{
+    display:flex; align-items:center; justify-content:space-between;
+    padding:16px 0;
+    gap:24px;
+  }
+  .logo{display:flex; align-items:baseline; gap:10px;}
+  .logo .mark{
+    font-family:'Fraunces',serif; font-size:26px; font-weight:700; color:var(--forest);
+    letter-spacing:-0.02em;
+  }
+  .logo .mark em{color:var(--gold); font-style:normal;}
+  .logo .tag{font-size:10.5px; letter-spacing:0.14em; text-transform:uppercase; color:var(--ink-soft);}
+  nav.main{display:flex; align-items:center; gap:30px;}
+  nav.main > ul{display:flex; gap:30px; align-items:center;}
+  nav.main > ul > li{position:relative;}
+  nav.main > ul > li > a{
+    font-size:14.5px; font-weight:600; color:var(--forest);
+    padding:10px 2px; display:inline-block;
+    border-bottom:2px solid transparent;
+  }
+  nav.main > ul > li:hover > a{border-color:var(--gold); color:var(--terracotta);}
+  .dropdown{
+    position:absolute; top:100%; left:0; background:#fff;
+    min-width:210px; box-shadow:var(--shadow); border-radius:var(--radius);
+    padding:8px 0; opacity:0; visibility:hidden; transform:translateY(6px);
+    transition:all .18s ease; border:1px solid var(--line);
+  }
+  li:hover .dropdown{opacity:1; visibility:visible; transform:translateY(0);}
+  .dropdown a{display:block; padding:10px 18px; font-size:14px; color:var(--ink); font-weight:500;}
+  .dropdown a:hover{background:var(--cream); color:var(--terracotta);}
+  .header-cta{display:flex; align-items:center; gap:16px;}
+  .btn{
+    display:inline-flex; align-items:center; gap:8px;
+    padding:12px 22px; border-radius:2px;
+    font-size:13.5px; font-weight:700; letter-spacing:0.03em;
+    text-transform:uppercase; border:1px solid transparent;
+    transition:all .18s ease;
+  }
+  .btn-gold{background:var(--gold); color:var(--forest);}
+  .btn-gold:hover{background:var(--gold-2);}
+  .btn-line{border-color:var(--forest); color:var(--forest);}
+  .btn-line:hover{background:var(--forest); color:var(--cream);}
+  .btn-wa{background:#2E5C41; color:#fff;}
+  .btn-wa:hover{background:#244A34;}
+  .burger{display:none; flex-direction:column; gap:5px; background:none; border:none; padding:6px;}
+  .burger span{width:24px; height:2px; background:var(--forest);}
+
+  /* ===== Hero ===== */
+  .hero{position:relative; height:640px; overflow:hidden; background:var(--forest);}
+  .hero-slide{
+    position:absolute; inset:0; opacity:0; transition:opacity 1.1s ease;
+  }
+  .hero-slide.active{opacity:1;}
+  .hero-slide img{width:100%; height:100%; object-fit:cover;}
+  .hero-slide::after{
+    content:''; position:absolute; inset:0;
+    background:linear-gradient(0deg, rgba(15,22,15,0.82) 0%, rgba(15,22,15,0.28) 46%, rgba(15,22,15,0.5) 100%);
+  }
+  .hero-content{
+    position:absolute; left:0; right:0; bottom:118px; z-index:5;
+    color:#fff;
+  }
+  .hero-slide-text{display:none;}
+  .hero-slide-text.active{display:block; animation:riseIn .8s ease both;}
+  @keyframes riseIn{from{opacity:0; transform:translateY(18px);} to{opacity:1; transform:translateY(0);}}
+  .hero-content .eyebrow{color:var(--gold-2);}
+  .hero-content h1{font-size:clamp(30px,4.4vw,54px); color:#fff; max-width:720px; margin-top:10px; line-height:1.06;}
+  .hero-content p{max-width:520px; margin-top:16px; color:rgba(255,255,255,0.85); font-size:16px;}
+  .hero-content .btn{margin-top:24px;}
+  .hero-dots{position:absolute; z-index:6; left:28px; bottom:118px; display:flex; gap:10px;}
+  .hero-arrows{position:absolute; z-index:6; right:28px; bottom:130px; display:flex; gap:10px;}
+  .hero-arrows button{
+    width:42px; height:42px; border-radius:50%; border:1px solid rgba(255,255,255,0.5);
+    background:rgba(255,255,255,0.08); color:#fff; font-size:16px;
+  }
+  .hero-arrows button:hover{background:var(--gold); border-color:var(--gold); color:var(--forest);}
+
+  /* ===== Search card ===== */
+  .search-card{
+    position:relative; z-index:20;
+    max-width:1120px; margin:-72px auto 0; background:#fff;
+    border-radius:6px; box-shadow:var(--shadow);
+    padding:26px 26px 22px;
+    display:grid; grid-template-columns:1.3fr 1.3fr 1fr 1fr auto; gap:0;
+    border:1px solid var(--line);
+  }
+  .search-field{
+    padding:6px 22px; border-right:1px solid var(--line);
+  }
+  .search-field:last-of-type{border-right:none;}
+  .search-field label{
+    display:block; font-size:11px; text-transform:uppercase; letter-spacing:0.1em;
+    font-weight:700; color:var(--ink-soft); margin-bottom:6px;
+  }
+  .search-field select, .search-field input{
+    border:none; background:transparent; font-family:'Inter',sans-serif;
+    font-size:15px; font-weight:600; color:var(--forest); width:100%; padding:2px 0;
+  }
+  .search-field select:focus, .search-field input:focus{outline:none;}
+  .search-go{display:flex; align-items:center; padding-left:18px;}
+  .search-go .btn{width:100%; justify-content:center; white-space:nowrap; padding:16px 26px;}
+
+  /* ===== Sections ===== */
+  section{padding:84px 0;}
+  .section-head{
+    display:flex; justify-content:space-between; align-items:flex-end;
+    margin-bottom:38px; gap:20px; flex-wrap:wrap;
+  }
+  .section-head h2{font-size:clamp(26px,3vw,38px); color:var(--forest); margin-top:8px;}
+  .section-head p{color:var(--ink-soft); max-width:460px; margin-top:10px;}
+  .view-all{
+    font-size:13.5px; font-weight:700; text-transform:uppercase; letter-spacing:0.05em;
+    color:var(--terracotta); border-bottom:2px solid var(--terracotta); padding-bottom:3px; white-space:nowrap;
+  }
+  .view-all:hover{color:var(--forest); border-color:var(--forest);}
+
+  /* Value strip */
+  .value-strip{background:var(--forest-2); padding:0;}
+  .value-grid{
+    display:grid; grid-template-columns:repeat(4,1fr);
+  }
+  .value-item{
+    padding:40px 34px; color:var(--cream); border-right:1px solid rgba(246,241,227,0.12);
+  }
+  .value-item:last-child{border-right:none;}
+  .value-item .num{font-family:'Big Shoulders Text',sans-serif; font-size:13px; color:var(--gold); letter-spacing:0.1em; font-weight:700;}
+  .value-item h3{font-size:19px; color:#fff; margin-top:10px;}
+  .value-item p{font-size:14px; color:rgba(246,241,227,0.72); margin-top:8px;}
+
+  /* Cards */
+  .card-grid{
+    display:grid; grid-template-columns:repeat(4,1fr); gap:26px;
+  }
+  .tour-card{
+    background:#fff; border:1px solid var(--line); border-radius:6px; overflow:hidden;
+    transition:transform .22s ease, box-shadow .22s ease;
+  }
+  .tour-card:hover{transform:translateY(-6px); box-shadow:var(--shadow);}
+  .tour-card .thumb{position:relative; height:190px; overflow:hidden;}
+  .tour-card .thumb img{width:100%; height:100%; object-fit:cover; transition:transform .5s ease;}
+  .tour-card:hover .thumb img{transform:scale(1.07);}
+  .tour-card .days{
+    position:absolute; top:14px; left:14px; background:rgba(22,38,28,0.82); color:var(--gold-2);
+    font-size:11.5px; font-weight:700; text-transform:uppercase; letter-spacing:0.06em;
+    padding:5px 10px; border-radius:2px;
+  }
+  .tour-card .body{padding:18px 18px 20px;}
+  .tour-card .country{
+    font-size:11px; text-transform:uppercase; letter-spacing:0.09em; color:var(--terracotta); font-weight:700;
+  }
+  .tour-card h4{font-size:16.5px; margin-top:8px; line-height:1.3; color:var(--forest); min-height:44px;}
+  .tour-card .price-row{
+    display:flex; justify-content:space-between; align-items:center; margin-top:16px;
+    padding-top:14px; border-top:1px solid var(--line);
+  }
+  .tour-card .price{font-family:'Fraunces',serif; font-size:19px; font-weight:600; color:var(--forest);}
+  .tour-card .price span{font-size:11px; color:var(--ink-soft); font-weight:400; font-family:'Inter',sans-serif;}
+  .tour-card .explore-link{
+    font-size:12.5px; font-weight:700; text-transform:uppercase; color:var(--terracotta);
+  }
+  .tour-card .explore-link:hover{color:var(--forest);}
+
+  .country-tabs{display:flex; gap:10px; flex-wrap:wrap; margin-bottom:10px;}
+  .country-tabs button{
+    padding:9px 18px; border-radius:20px; border:1px solid var(--line); background:#fff;
+    font-size:13.5px; font-weight:600; color:var(--ink-soft);
+  }
+  .country-tabs button.active{background:var(--forest); color:var(--cream); border-color:var(--forest);}
+
+  /* Region band */
+  .region-band{
+    display:grid; grid-template-columns:repeat(4,1fr); gap:1px; background:var(--line);
+    border:1px solid var(--line); margin-top:60px;
+  }
+  .region-item{
+    background:var(--cream); padding:34px 30px; position:relative;
+  }
+  .region-item h3{font-size:21px; color:var(--forest);}
+  .region-item .count{font-size:13.5px; color:var(--ink-soft); margin-top:6px;}
+  .region-item a{
+    display:inline-block; margin-top:16px; font-size:12.5px; font-weight:700; text-transform:uppercase;
+    color:var(--terracotta); border-bottom:1px solid var(--terracotta);
+  }
+
+  /* Why-us / story split */
+  .story{
+    display:grid; grid-template-columns:0.9fr 1.1fr; gap:60px; align-items:center;
+  }
+  .story .imgset{position:relative;}
+  .story .imgset img{border-radius:6px; box-shadow:var(--shadow);}
+  .story .imgset img.small{
+    position:absolute; width:52%; bottom:-40px; right:-40px; border:6px solid var(--cream);
+  }
+  .story .content .eyebrow{margin-bottom:10px;}
+  .story h2{font-size:clamp(26px,3vw,36px); color:var(--forest); line-height:1.15; margin-bottom:18px;}
+  .story p{color:var(--ink-soft); margin-bottom:16px;}
+  .story ul{margin-top:22px; display:grid; gap:14px;}
+  .story ul li{display:flex; gap:12px; align-items:flex-start; font-size:14.5px; color:var(--ink);}
+  .story ul li .tick{
+    width:22px; height:22px; border-radius:50%; background:var(--gold); color:var(--forest);
+    display:flex; align-items:center; justify-content:center; font-size:12px; flex:none; font-weight:700;
+  }
+
+  /* Newsletter */
+  .newsletter{
+    background:var(--forest); color:var(--cream); border-radius:8px;
+    padding:56px 60px; display:flex; justify-content:space-between; align-items:center; gap:30px; flex-wrap:wrap;
+  }
+  .newsletter h2{color:#fff; font-size:clamp(22px,2.6vw,30px); max-width:420px;}
+  .newsletter p{color:rgba(246,241,227,0.7); margin-top:10px; max-width:420px;}
+  .newsletter form{display:flex; gap:0; flex:1; max-width:420px; min-width:280px;}
+  .newsletter input{
+    flex:1; border:1px solid rgba(246,241,227,0.35); background:rgba(246,241,227,0.06);
+    padding:15px 18px; color:#fff; font-size:14px; border-radius:2px 0 0 2px;
+  }
+  .newsletter input::placeholder{color:rgba(246,241,227,0.5);}
+  .newsletter input:focus{outline:none; border-color:var(--gold);}
+  .newsletter button{
+    background:var(--gold); border:none; color:var(--forest); padding:0 26px; font-weight:700;
+    text-transform:uppercase; font-size:13px; border-radius:0 2px 2px 0;
+  }
+  .newsletter button:hover{background:var(--gold-2);}
+
+  /* Magazine */
+  .mag-grid{display:grid; grid-template-columns:repeat(3,1fr); gap:26px;}
+  .mag-card{background:#fff; border:1px solid var(--line); border-radius:6px; overflow:hidden;}
+  .mag-card .thumb{height:190px; overflow:hidden;}
+  .mag-card .thumb img{width:100%; height:100%; object-fit:cover;}
+  .mag-card .body{padding:20px;}
+  .mag-card .eyebrow{color:var(--terracotta);}
+  .mag-card h4{margin-top:8px; font-size:17px; color:var(--forest); line-height:1.32;}
+  .mag-card p{font-size:13.5px; color:var(--ink-soft); margin-top:10px;}
+
+  /* Partners strip */
+  .partners{display:flex; gap:40px; align-items:center; flex-wrap:wrap; justify-content:space-between; opacity:0.75;}
+  .partners img{height:44px; width:auto; border-radius:50%; filter:grayscale(100%); object-fit:cover;}
+
+  /* Footer */
+  footer.site{background:var(--forest-2); color:rgba(246,241,227,0.82); padding-top:74px;}
+  .footer-grid{
+    display:grid; grid-template-columns:1.4fr 1fr 1fr 1.2fr; gap:40px; padding-bottom:50px;
+    border-bottom:1px solid rgba(246,241,227,0.12);
+  }
+  .footer-grid .logo .mark{color:#fff;}
+  .footer-grid .about{color:rgba(246,241,227,0.62); font-size:14px; margin-top:16px; max-width:280px;}
+  footer h5{color:#fff; font-size:13.5px; text-transform:uppercase; letter-spacing:0.08em; margin-bottom:18px;}
+  footer .contact-list li{display:flex; gap:12px; margin-bottom:16px; font-size:14px; align-items:flex-start;}
+  footer .contact-list svg{width:16px; height:16px; fill:var(--gold); flex:none; margin-top:2px;}
+  footer .links li{margin-bottom:12px; font-size:14px;}
+  footer .links a:hover{color:var(--gold-2);}
+  footer .social-row a{border-color:rgba(246,241,227,0.25); color:rgba(246,241,227,0.82);}
+  .footer-bottom{
+    display:flex; justify-content:space-between; align-items:center; padding:26px 0;
+    font-size:13px; color:rgba(246,241,227,0.55); flex-wrap:wrap; gap:12px;
+  }
+  .accred-strip{
+    display:flex; justify-content:space-between; align-items:center; padding:18px 0;
+    border-bottom:1px solid rgba(246,241,227,0.12); font-size:12.5px; color:rgba(246,241,227,0.55);
+    flex-wrap:wrap; gap:10px;
+  }
+
+  /* WhatsApp floating button */
+  .wa-float{
+    position:fixed; bottom:26px; right:26px; z-index:200;
+    width:58px; height:58px; border-radius:50%; background:#25D366; color:#fff;
+    display:flex; align-items:center; justify-content:center; box-shadow:0 10px 26px rgba(0,0,0,0.28);
+  }
+  .wa-float svg{width:28px; height:28px; fill:#fff;}
+  .wa-float:hover{background:#1FBF5A;}
+
+  /* Booking modal */
+  .modal-overlay{
+    position:fixed; inset:0; background:rgba(15,22,15,0.62); z-index:300;
+    display:none; align-items:center; justify-content:center; padding:20px;
+  }
+  .modal-overlay.open{display:flex;}
+  .modal{
+    background:#fff; width:100%; max-width:440px; border-radius:8px; padding:32px;
+    position:relative; box-shadow:var(--shadow); max-height:90vh; overflow-y:auto;
+  }
+  .modal-close{position:absolute; top:16px; right:18px; font-size:20px; color:var(--ink-soft); background:none; border:none;}
+  .modal h3{color:var(--forest); font-size:21px; margin-bottom:6px;}
+  .modal p.sub{color:var(--ink-soft); font-size:13.5px; margin-bottom:20px;}
+  .modal label{display:block; font-size:12px; font-weight:700; text-transform:uppercase; letter-spacing:0.05em; color:var(--ink-soft); margin:14px 0 6px;}
+  .modal input, .modal select, .modal textarea{
+    width:100%; border:1px solid var(--line); border-radius:4px; padding:11px 13px; font-size:14.5px; font-family:'Inter',sans-serif; color:var(--ink);
+  }
+  .modal textarea{resize:vertical; min-height:70px;}
+  .modal .btn{width:100%; justify-content:center; margin-top:22px;}
+
+  /* Details modal */
+  .detail-modal{max-width:640px; padding:0;}
+  .detail-modal .dimg{height:280px; position:relative; overflow:hidden; border-radius:8px 8px 0 0;}
+  .detail-modal .dimg img{width:100%; height:100%; object-fit:cover;}
+  .detail-modal .dclose{position:absolute; top:14px; right:14px; width:34px; height:34px; border-radius:50%; background:rgba(15,22,15,0.55); color:#fff; border:none; font-size:19px; z-index:2;}
+  .detail-modal .dbody{padding:28px 30px 30px;}
+  .detail-modal .dcountry{font-size:11.5px; text-transform:uppercase; letter-spacing:0.09em; color:var(--terracotta); font-weight:700;}
+  .detail-modal h3{font-size:24px; color:var(--forest); margin-top:8px; line-height:1.25;}
+  .detail-modal .dmeta{display:flex; gap:18px; margin-top:12px; flex-wrap:wrap;}
+  .detail-modal .dmeta span{font-size:12.5px; font-weight:700; color:var(--ink-soft); background:var(--cream-2); padding:6px 12px; border-radius:20px;}
+  .detail-modal .ddesc{margin-top:18px; color:var(--ink-soft); font-size:14.5px; line-height:1.7;}
+  .detail-modal .dhighlights{margin-top:18px;}
+  .detail-modal .dhighlights li{display:flex; gap:10px; padding:6px 0; font-size:14px; color:var(--ink);}
+  .detail-modal .dhighlights .tick{color:var(--gold); font-weight:700;}
+  .detail-modal .dprice-row{display:flex; justify-content:space-between; align-items:center; margin-top:22px; padding-top:18px; border-top:1px solid var(--line);}
+  .detail-modal .dprice{font-family:'Fraunces',serif; font-size:26px; font-weight:600; color:var(--forest);}
+  .detail-modal .dprice span{font-size:12px; color:var(--ink-soft); font-weight:400; font-family:'Inter',sans-serif; display:block;}
+  .detail-modal .dbtns{display:flex; gap:12px; margin-top:20px;}
+  .detail-modal .dbtns .btn{flex:1; justify-content:center;}
+
+  /* Currency select */
+  .currency-select{
+    background:transparent; border:1px solid rgba(246,241,227,0.35); color:var(--cream-2);
+    font-size:12.5px; font-weight:700; border-radius:20px; padding:5px 10px; letter-spacing:0.03em;
+  }
+  .currency-select:focus{outline:none;}
+  .currency-select option{color:var(--ink); background:#fff;}
+
+  /* Mobile nav drawer */
+  .mnav{
+    position:fixed; inset:0 0 0 auto; width:82%; max-width:340px; background:var(--forest);
+    color:var(--cream); z-index:400; transform:translateX(100%); transition:transform .3s ease;
+    padding:26px 24px; overflow-y:auto;
+  }
+  .mnav.open{transform:translateX(0);}
+  .mnav-overlay{
+    position:fixed; inset:0; background:rgba(0,0,0,0.5); z-index:399; display:none;
+  }
+  .mnav-overlay.open{display:block;}
+  .mnav-close{background:none; border:none; color:var(--cream); font-size:24px; float:right;}
+  .mnav ul{margin-top:40px;}
+  .mnav > ul > li{border-bottom:1px solid rgba(246,241,227,0.14);}
+  .mnav > ul > li > a{display:block; padding:14px 0; font-size:16px; font-weight:600; color:#fff;}
+  .mnav .dropdown{position:static; background:none; box-shadow:none; padding-left:14px; display:none; opacity:1; visibility:visible; transform:none; border:none;}
+  .mnav .dropdown a{color:rgba(246,241,227,0.7); padding:9px 0;}
+  .mnav li.mopen .dropdown{display:block;}
+
+  /* Responsive */
+  @media (max-width: 1080px){
+    .card-grid{grid-template-columns:repeat(2,1fr);}
+    .region-band{grid-template-columns:repeat(2,1fr);}
+    .value-grid{grid-template-columns:repeat(2,1fr);}
+    .story{grid-template-columns:1fr;}
+    .story .imgset{margin-bottom:60px;}
+    .mag-grid{grid-template-columns:1fr; }
+    .search-card{grid-template-columns:1fr 1fr;}
+    .search-field{border-right:none; border-bottom:1px solid var(--line); padding:14px 8px;}
+    .search-go{grid-column:1/-1;}
+  }
+  @media (max-width: 760px){
+    nav.main{display:none;}
+    .header-cta .btn-line{display:none;}
+    .burger{display:flex;}
+    .topbar .left{display:none;}
+    .detail-modal .dimg{height:190px;}
+    .detail-modal .dbody{padding:20px 20px 22px;}
+    .detail-modal .dbtns{flex-direction:column;}
+    .hero{height:560px;}
+    .hero-content{bottom:150px;}
+    .hero-dots, .hero-arrows{display:none;}
+    .search-card{grid-template-columns:1fr; margin-top:-50px; padding:20px;}
+    .card-grid{grid-template-columns:1fr;}
+    .value-grid{grid-template-columns:1fr;}
+    .value-item{border-right:none; border-bottom:1px solid rgba(246,241,227,0.12);}
+    .region-band{grid-template-columns:1fr;}
+    .footer-grid{grid-template-columns:1fr; gap:34px;}
+    section{padding:56px 0;}
+    .newsletter{padding:36px 26px;}
+  }
+</style>
+</head>
+<body>
+
+<!-- ===== Top utility bar ===== -->
+<div class="topbar">
+  <div class="wrap">
+    <div class="left">
+      <span>Surveyors Court, Woodvale Grove, Westlands – Nairobi, Kenya</span>
+      <span>8am – 7pm (EAT)</span>
+    </div>
+    <div class="right">
+      <select class="currency-select" id="currencySelect" aria-label="Select currency" onchange="setCurrency(this.value)">
+        <option value="USD">USD $</option>
+        <option value="KES">KES KSh</option>
+        <option value="UGX">UGX USh</option>
+        <option value="TZS">TZS TSh</option>
+      </select>
+      <a href="tel:+254100009185">+254 100 009 185</a>
+      <div class="social-row">
+        <a href="https://x.com/milana_tours" aria-label="X / Twitter" target="_blank" rel="noopener"><svg viewBox="0 0 24 24"><path d="M18.9 2H22l-7.6 8.7L23.3 22H16.9l-5-6.6L6.1 22H3l8.2-9.3L2.7 2h6.6l4.5 6.1L18.9 2Zm-1.1 18h1.7L7.3 3.9H5.5L17.8 20Z"/></svg></a>
+        <a href="https://www.facebook.com/milanatours" aria-label="Facebook" target="_blank" rel="noopener"><svg viewBox="0 0 24 24"><path d="M13.5 21v-7.9h2.6l.4-3.1h-3v-2c0-.9.2-1.5 1.6-1.5H16V3.5c-.3 0-1.3-.1-2.4-.1-2.4 0-4.1 1.5-4.1 4.2v2.3H7v3.1h2.5V21h4Z"/></svg></a>
+        <a href="https://www.instagram.com/milana_tours/" aria-label="Instagram" target="_blank" rel="noopener"><svg viewBox="0 0 24 24"><path d="M12 8.6a3.4 3.4 0 1 0 0 6.8 3.4 3.4 0 0 0 0-6.8Zm0 5.6a2.2 2.2 0 1 1 0-4.4 2.2 2.2 0 0 1 0 4.4ZM16.9 4H7.1A3.1 3.1 0 0 0 4 7.1v9.8A3.1 3.1 0 0 0 7.1 20h9.8a3.1 3.1 0 0 0 3.1-3.1V7.1A3.1 3.1 0 0 0 16.9 4Zm1.9 12.9a1.9 1.9 0 0 1-1.9 1.9H7.1a1.9 1.9 0 0 1-1.9-1.9V7.1a1.9 1.9 0 0 1 1.9-1.9h9.8a1.9 1.9 0 0 1 1.9 1.9v9.8ZM16.7 7a.9.9 0 1 0 0 1.8.9.9 0 0 0 0-1.8Z"/></svg></a>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- ===== Header ===== -->
+<header class="site">
+  <div class="wrap nav-row">
+    <a href="#" class="logo">
+      <span class="mark">Milana <em>Tours</em></span>
+    </a>
+    <nav class="main">
+      <ul>
+        <li><a href="#destinations">Destinations</a>
+          <div class="dropdown">
+            <a href="#kenya">Kenya Safaris</a>
+            <a href="#tanzania">Tanzania Safaris</a>
+            <a href="#uganda">Uganda Safaris</a>
+            <a href="#other-africa">Rest of Africa Safaris</a>
+          </div>
+        </li>
+        <li><a href="#cruise">Cruise Tours</a></li>
+        <li><a href="#flights">Flight Bookings</a></li>
+        <li><a href="#about">Our Company</a>
+          <div class="dropdown">
+            <a href="#about">About Us</a>
+            <a href="#contact">Contact Us</a>
+            <a href="#contact">Work with Us</a>
+          </div>
+        </li>
+      </ul>
+    </nav>
+    <div class="header-cta">
+      <a href="#contact" class="btn btn-line">Sign In</a>
+      <a href="https://wa.me/254100009185?text=Hello%20Milana%20Tours%2C%20I%27d%20like%20to%20enquire%20about%20a%20safari." target="_blank" rel="noopener" class="btn btn-wa">
+        <svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 0 0-8.6 15L2 22l5.2-1.4A10 10 0 1 0 12 2Zm0 18a8 8 0 0 1-4.1-1.1l-.3-.2-3 .8.8-2.9-.2-.3A8 8 0 1 1 12 20Zm4.4-5.9c-.2-.1-1.4-.7-1.6-.8-.2-.1-.4-.1-.6.1-.2.2-.6.8-.8 1-.1.2-.3.2-.5.1-.2-.1-1-.4-1.9-1.2-.7-.6-1.2-1.4-1.3-1.6-.1-.2 0-.4.1-.5l.4-.4c.1-.1.2-.3.2-.4 0-.2 0-.4 0-.5s-.6-1.5-.8-2c-.2-.5-.4-.4-.6-.4h-.5c-.2 0-.5.1-.7.3-.2.2-.9.9-.9 2.2 0 1.3.9 2.6 1.1 2.8.1.2 1.9 2.9 4.6 4 .6.3 1.1.4 1.5.6.6.2 1.2.2 1.6.1.5-.1 1.4-.6 1.6-1.1.2-.5.2-1 .1-1.1-.1-.1-.2-.2-.4-.3Z"/></svg>
+        WhatsApp Us
+      </a>
+    </div>
+    <button class="burger" onclick="toggleMobileNav(true)" aria-label="Open menu"><span></span><span></span><span></span></button>
+  </div>
+</header>
+
+<!-- ===== Mobile nav ===== -->
+<div class="mnav-overlay" id="mnavOverlay" onclick="toggleMobileNav(false)"></div>
+<div class="mnav" id="mnav">
+  <button class="mnav-close" onclick="toggleMobileNav(false)">&times;</button>
+  <ul>
+    <li class="hasdrop"><a href="#" onclick="event.preventDefault(); this.parentNode.classList.toggle('mopen')">Destinations</a>
+      <div class="dropdown">
+        <a href="#kenya" onclick="toggleMobileNav(false)">Kenya Safaris</a>
+        <a href="#tanzania" onclick="toggleMobileNav(false)">Tanzania Safaris</a>
+        <a href="#uganda" onclick="toggleMobileNav(false)">Uganda Safaris</a>
+        <a href="#other-africa" onclick="toggleMobileNav(false)">Rest of Africa Safaris</a>
+      </div>
+    </li>
+    <li><a href="#cruise" onclick="toggleMobileNav(false)">Cruise Tours</a></li>
+    <li><a href="#flights" onclick="toggleMobileNav(false)">Flight Bookings</a></li>
+    <li><a href="#about" onclick="toggleMobileNav(false)">About Us</a></li>
+    <li><a href="#contact" onclick="toggleMobileNav(false)">Contact Us</a></li>
+  </ul>
+  <a href="https://wa.me/254100009185" target="_blank" rel="noopener" class="btn btn-wa" style="margin-top:26px; justify-content:center;">WhatsApp Us</a>
+</div>
+
+<!-- ===== Hero ===== -->
+<div class="hero" id="hero">
+  <div class="hero-slide active"><img src="https://commons.wikimedia.org/wiki/Special:FilePath/File:Wildebeest%20Migration%20Masai%20mara.jpg" alt="Maasai Mara wildebeest migration"></div>
+  <div class="hero-slide"><img src="https://commons.wikimedia.org/wiki/Special:FilePath/File:Mount%20Kenya%20-%20Volcanic%20Mountain%20in%20Central%20Kenya.jpg" alt="Mount Kenya climb"></div>
+  <div class="hero-slide"><img src="https://commons.wikimedia.org/wiki/Special:FilePath/File:Elephants%20at%20Amboseli%20national%20park%20against%20Mount%20Kilimanjaro.jpg" alt="Kenya and Tanzania safari"></div>
+  <div class="hero-slide"><img src="https://commons.wikimedia.org/wiki/Special:FilePath/File:Mountain%20Gorilla,%20Bwindi,%20Uganda%20(16372469599).jpg" alt="Gorilla trekking in Uganda"></div>
+
+  <div class="hero-content wrap">
+    <div class="hero-slide-text active">
+      <div class="eyebrow">Slide 01 — The Great Migration</div>
+      <h1>The Great Wildebeest Migration</h1>
+      <p>Enjoy a thrilling 3 days Masai Mara safari tour to witness the breathtaking seventh wonder of the world.</p>
+      <a href="#kenya" class="btn btn-gold">Explore</a>
+    </div>
+    <div class="hero-slide-text">
+      <div class="eyebrow">Slide 02 — Mountaineering</div>
+      <h1>Conquer Mount Kenya</h1>
+      <p>Conquer the peaks, discover your limits. Discover the great scenery and wildlife of Mt. Kenya.</p>
+      <a href="#kenya" class="btn btn-gold">Explore</a>
+    </div>
+    <div class="hero-slide-text">
+      <div class="eyebrow">Slide 03 — Twin Nations</div>
+      <h1>Discover Kenya and Tanzania</h1>
+      <p>Embark on an 11 day tour of Kenya and Tanzania covering the best parks in both countries.</p>
+      <a href="#tanzania" class="btn btn-gold">Explore</a>
+    </div>
+    <div class="hero-slide-text">
+      <div class="eyebrow">Slide 04 — Uganda</div>
+      <h1>Experience Gorilla Trek in Uganda</h1>
+      <p>A 3 day Bwindi gorilla tracking safari will let you trek the rare mountain gorillas of the Impenetrable Forest.</p>
+      <a href="#uganda" class="btn btn-gold">Explore</a>
+    </div>
+  </div>
+
+  <div class="hero-dots" id="heroDots"></div>
+  <div class="hero-arrows">
+    <button onclick="shiftSlide(-1)" aria-label="Previous slide">&#8592;</button>
+    <button onclick="shiftSlide(1)" aria-label="Next slide">&#8594;</button>
+  </div>
+</div>
+
+<!-- ===== Search card ===== -->
+<div class="wrap">
+  <div class="search-card" id="searchCard">
+    <div class="search-field">
+      <label>Where are you going?</label>
+      <select id="fDestination">
+        <option value="">All Destinations</option>
+        <option value="kenya">Kenya Safaris</option>
+        <option value="uganda">Uganda Safaris</option>
+        <option value="tanzania">Tanzania Safaris</option>
+        <option value="other-africa">Rest of Africa Safaris</option>
+      </select>
+    </div>
+    <div class="search-field">
+      <label>Activity</label>
+      <select id="fActivity">
+        <option>All Activities</option>
+        <option>Wildlife</option>
+        <option>Hiking</option>
+        <option>Beaches</option>
+        <option>Culture</option>
+        <option>Family</option>
+        <option>Adventure</option>
+        <option>EcoTourism</option>
+      </select>
+    </div>
+    <div class="search-field">
+      <label>Dates</label>
+      <input type="date" id="fDate">
+    </div>
+    <div class="search-field">
+      <label>Guests</label>
+      <select id="fGuests">
+        <option>1 Person</option>
+        <option>2 Persons</option>
+        <option>3 Persons</option>
+        <option>4+ Persons</option>
+      </select>
+    </div>
+    <div class="search-go">
+      <button class="btn btn-gold" onclick="runSearch()">Search Tours</button>
+    </div>
+  </div>
+</div>
+
+<!-- ===== Value strip ===== -->
+<div class="value-strip" style="margin-top:70px;">
+  <div class="wrap">
+    <div class="value-grid">
+      <div class="value-item">
+        <h3>Popular Destinations</h3>
+        <p>Great safari and tour packages across East and Southern Africa.</p>
+      </div>
+      <div class="value-item">
+        <h3>Best Price Guarantee</h3>
+        <p>Unbeatable rates for budget, mid-range and luxury holidays.</p>
+      </div>
+      <div class="value-item">
+        <h3>Top Notch Support</h3>
+        <p>Our travel consultants are on standby for you, 24/7.</p>
+      </div>
+      <div class="value-item">
+        <h3>We Do The Legwork</h3>
+        <p>Relax — every detail of your trip is packaged up for you.</p>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- ===== Recommended Destinations ===== -->
+<section id="recommended">
+  <div class="wrap">
+    <div class="section-head">
+      <div>
+        <div class="eyebrow">Handpicked For You</div>
+        <h2>Recommended Destinations</h2>
+        <p>Our travel consultants' current favourites, from short Mara getaways to grand multi-country expeditions.</p>
+      </div>
+      <a href="#kenya" class="view-all">View All Safari Deals</a>
+    </div>
+    <div class="card-grid" id="recommendedGrid">
+      <!-- injected by JS -->
+    </div>
+  </div>
+</section>
+
+<div class="trail"></div>
+
+<!-- ===== Country sections ===== -->
+<section id="destinations">
+  <div class="wrap">
+    <div class="section-head">
+      <div>
+        <div class="eyebrow">Browse By Country</div>
+        <h2>Safaris by Destination</h2>
+      </div>
+    </div>
+    <div class="country-tabs" id="countryTabs">
+      <button data-c="kenya" class="active">Kenya · 46 Tours</button>
+      <button data-c="tanzania">Tanzania · 20 Tours</button>
+      <button data-c="uganda">Uganda · 9 Tours</button>
+      <button data-c="other-africa">Rest of Africa · 26 Tours</button>
+    </div>
+    <div class="card-grid" id="countryGrid" style="margin-top:30px;"></div>
+    <div style="text-align:center; margin-top:40px;">
+      <button id="countryViewAll" class="btn btn-line" onclick="viewAllCountry()">View All Kenya Safari Deals</button>
+    </div>
+  </div>
+</section>
+
+<!-- Anchors for nav targeting -->
+<span id="kenya" style="position:relative; top:-90px; display:block;"></span>
+<span id="tanzania" style="position:relative; top:-90px; display:block;"></span>
+<span id="uganda" style="position:relative; top:-90px; display:block;"></span>
+<span id="other-africa" style="position:relative; top:-90px; display:block;"></span>
+
+<!-- ===== Region band ===== -->
+<div class="wrap">
+  <div class="region-band">
+    <div class="region-item">
+      <h3>Kenya Safaris</h3>
+      <div class="count">46 Tours</div>
+      <a href="#kenya" onclick="selectCountry('kenya')">Explore</a>
+    </div>
+    <div class="region-item">
+      <h3>Tanzania Safaris</h3>
+      <div class="count">20 Tours</div>
+      <a href="#tanzania" onclick="selectCountry('tanzania')">Explore</a>
+    </div>
+    <div class="region-item">
+      <h3>Uganda Safaris</h3>
+      <div class="count">9 Tours</div>
+      <a href="#uganda" onclick="selectCountry('uganda')">Explore</a>
+    </div>
+    <div class="region-item">
+      <h3>Rest of Africa Safaris</h3>
+      <div class="count">26 Tours</div>
+      <a href="#other-africa" onclick="selectCountry('other-africa')">Explore</a>
+    </div>
+  </div>
+</div>
+
+<!-- ===== Story / Why us ===== -->
+<section id="about">
+  <div class="wrap story">
+    <div class="imgset">
+      <img src="https://commons.wikimedia.org/wiki/Special:FilePath/File:Wildebeest%20Migration%20Masai%20mara.jpg" alt="Maasai Mara safari game drive">
+      <img class="small" src="https://commons.wikimedia.org/wiki/Special:FilePath/File:Mountain%20Gorilla,%20Bwindi,%20Uganda%20(16372469599).jpg" alt="Gorilla trekking Uganda">
+    </div>
+    <div class="content">
+      <div class="eyebrow">Our Company</div>
+      <h2>We do more homework than anyone else.</h2>
+      <p>Milana Tours and Safaris is naturally head of the class when it comes to luxury travel planning in Africa. Based in Westlands, Nairobi, our team designs Budget, Mid-range and Luxury journeys across Kenya, Tanzania, Uganda and beyond.</p>
+      <p>From the wildebeest migration in the Maasai Mara to gorilla treks in Bwindi and beach escapes in Zanzibar, every itinerary is built around what matters most to you.</p>
+      <ul>
+        <li><span class="tick">&#10003;</span> Hand-picked lodges and camps across every price tier</li>
+        <li><span class="tick">&#10003;</span> Licensed guides and TRA-accredited operations</li>
+        <li><span class="tick">&#10003;</span> 24/7 consultant support before, during and after travel</li>
+        <li><span class="tick">&#10003;</span> Flight bookings, cruise tours and cross-border logistics handled for you</li>
+      </ul>
+      <a href="#contact" class="btn btn-gold" style="margin-top:26px;">Talk To A Consultant</a>
+    </div>
+  </div>
+</section>
+
+<div class="trail"></div>
+
+<!-- ===== Cruise & Flights teaser ===== -->
+<section id="cruise-flights">
+  <div class="wrap">
+    <div class="section-head">
+      <div>
+        <div class="eyebrow">Beyond Safaris</div>
+        <h2>Cruise Tours & Flight Bookings</h2>
+        <p>We handle the journey, not just the destination — from ocean cruises to connecting flights across Africa.</p>
+      </div>
+    </div>
+    <div style="display:grid; grid-template-columns:1fr 1fr; gap:26px;">
+      <div class="tour-card" id="cruise">
+        <div class="thumb"><img src="https://commons.wikimedia.org/wiki/Special:FilePath/File:Dead%20Vlei,%20Sossusvlei,%20Namibia,%202018-08-06,%20DD%20018-033%20PAN.jpg" alt="Cruise tours"></div>
+        <div class="body">
+          <div class="country">Cruise Tours</div>
+          <h4 style="min-height:auto;">Coastal and ocean cruise itineraries paired with your safari</h4>
+          <a href="https://wa.me/254100009185?text=Hi%2C%20I%27m%20interested%20in%20cruise%20tours." target="_blank" rel="noopener" class="explore-link">Enquire on WhatsApp &rarr;</a>
+        </div>
+      </div>
+      <div class="tour-card" id="flights">
+        <div class="thumb"><img src="https://commons.wikimedia.org/wiki/Special:FilePath/File:Mt.%20Kilimanjaro%2012.2006.JPG" alt="Flight bookings"></div>
+        <div class="body">
+          <div class="country">Flight Bookings</div>
+          <h4 style="min-height:auto;">Domestic and regional flight bookings across East Africa</h4>
+          <a href="https://wa.me/254100009185?text=Hi%2C%20I%27d%20like%20help%20with%20a%20flight%20booking." target="_blank" rel="noopener" class="explore-link">Enquire on WhatsApp &rarr;</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== Newsletter ===== -->
+<section>
+  <div class="wrap">
+    <div class="newsletter">
+      <div>
+        <div class="eyebrow" style="color:var(--gold-2);">Stay In The Loop</div>
+        <h2>Subscribe and don't miss out</h2>
+        <p>New itineraries, seasonal offers and travel tips from Milana Tours, straight to your inbox.</p>
+      </div>
+      <form onsubmit="event.preventDefault(); alert('Thanks for subscribing!'); this.reset();">
+        <input type="email" placeholder="Enter your email" required>
+        <button type="submit">Subscribe</button>
+      </form>
+    </div>
+  </div>
+</section>
+
+<!-- ===== Magazine ===== -->
+<section id="magazine">
+  <div class="wrap">
+    <div class="section-head">
+      <div>
+        <div class="eyebrow">From The Journal</div>
+        <h2>Magazine</h2>
+      </div>
+    </div>
+    <div class="mag-grid">
+      <div class="mag-card">
+        <div class="thumb"><img src="https://commons.wikimedia.org/wiki/Special:FilePath/File:Lion%20in%20Ngorongoro%20Crater,%20Tanzania.jpg" alt="Kenya Wildlife Service park fees"></div>
+        <div class="body">
+          <div class="eyebrow">Travel News</div>
+          <h4>Kenya Wildlife Service Introduces New Park Entry Fees — What You Need to Know</h4>
+          <p>What changed, why the increase, and how the new fees affect your next Kenya safari itinerary.</p>
+        </div>
+      </div>
+      <div class="mag-card">
+        <div class="thumb"><img src="https://commons.wikimedia.org/wiki/Special:FilePath/File:White%20sandy%20beach%20at%20Nungwi,%20Zanzibar.jpg" alt="Adventures of Africa"></div>
+        <div class="body">
+          <div class="eyebrow">Inspiration</div>
+          <h4>Enjoy the Adventures of Africa</h4>
+          <p>From golden savannahs to rich cultures, Africa keeps beckoning travellers with unparalleled experiences.</p>
+        </div>
+      </div>
+      <div class="mag-card">
+        <div class="thumb"><img src="https://commons.wikimedia.org/wiki/Special:FilePath/File:Lion%20(Panthera%20leo)%20male%206y.jpg" alt="Reasons to go on a cruise"></div>
+        <div class="body">
+          <div class="eyebrow">Guides</div>
+          <h4>10 Reasons Why Everyone Should Go On A Cruise</h4>
+          <p>Easy, safe and hassle-free — why cruising deserves a spot on your next holiday shortlist.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== Partners ===== -->
+<section style="padding-top:0;">
+  <div class="wrap">
+    <div class="section-head">
+      <div><div class="eyebrow">Trusted By</div><h2 style="font-size:24px;">Our Partners</h2></div>
+    </div>
+    <div class="partners">
+      <img src="https://milanatours.com/wp-content/uploads/2024/07/tripadvisor-100x100.jpeg" alt="Tripadvisor">
+      <img src="https://milanatours.com/wp-content/uploads/2024/07/f32e4659-553a-454b-966f-430389d7deca-100x100.jpeg" alt="Partner">
+      <img src="https://milanatours.com/wp-content/uploads/2024/07/d8c0986b-2d67-4639-8d14-9148516ebcac-100x100.jpeg" alt="Partner">
+      <img src="https://milanatours.com/wp-content/uploads/2024/07/72cee08f-13fd-4484-b383-9a3dd1644540-100x100.jpeg" alt="Partner">
+      <img src="https://milanatours.com/wp-content/uploads/2024/07/24af1034-72bd-44e4-8fd3-0889263bbcef-100x100.jpeg" alt="Partner">
+      <img src="https://milanatours.com/wp-content/uploads/2024/07/9ac2c2a1-15ba-44b6-8751-8cb9bfb9bcd4-100x100.jpeg" alt="Partner">
+      <img src="https://milanatours.com/wp-content/uploads/2024/07/212411d0-db7f-48c6-b4ba-750715b7b4c2-100x100.jpeg" alt="Partner">
+    </div>
+  </div>
+</section>
+
+<!-- ===== Footer ===== -->
+<footer class="site" id="contact">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <div class="logo"><span class="mark">Milana <em>Tours</em></span></div>
+        <p class="about">Milana Tours and Safaris is naturally head of the class when it comes to luxury travel planning, because we do more homework than anyone else.</p>
+        <div class="social-row" style="margin-top:20px;">
+          <a href="https://x.com/milana_tours" target="_blank" rel="noopener" aria-label="X"><svg viewBox="0 0 24 24"><path d="M18.9 2H22l-7.6 8.7L23.3 22H16.9l-5-6.6L6.1 22H3l8.2-9.3L2.7 2h6.6l4.5 6.1L18.9 2Z"/></svg></a>
+          <a href="https://www.facebook.com/milanatours" target="_blank" rel="noopener" aria-label="Facebook"><svg viewBox="0 0 24 24"><path d="M13.5 21v-7.9h2.6l.4-3.1h-3v-2c0-.9.2-1.5 1.6-1.5H16V3.5c-.3 0-1.3-.1-2.4-.1-2.4 0-4.1 1.5-4.1 4.2v2.3H7v3.1h2.5V21h4Z"/></svg></a>
+          <a href="https://www.instagram.com/milana_tours/" target="_blank" rel="noopener" aria-label="Instagram"><svg viewBox="0 0 24 24"><path d="M12 8.6a3.4 3.4 0 1 0 0 6.8 3.4 3.4 0 0 0 0-6.8Zm0 5.6a2.2 2.2 0 1 1 0-4.4 2.2 2.2 0 0 1 0 4.4ZM16.9 4H7.1A3.1 3.1 0 0 0 4 7.1v9.8A3.1 3.1 0 0 0 7.1 20h9.8a3.1 3.1 0 0 0 3.1-3.1V7.1A3.1 3.1 0 0 0 16.9 4Z"/></svg></a>
+          <a href="https://www.youtube.com/@milanatours" target="_blank" rel="noopener" aria-label="Youtube"><svg viewBox="0 0 24 24"><path d="M23 12s0-3.4-.4-4.9c-.3-.9-1-1.6-1.9-1.8C18.9 5 12 5 12 5s-6.9 0-8.7.3c-.9.2-1.6.9-1.9 1.8C1 8.6 1 12 1 12s0 3.4.4 4.9c.3.9 1 1.6 1.9 1.8C5.1 19 12 19 12 19s6.9 0 8.7-.3c.9-.2 1.6-.9 1.9-1.8.4-1.5.4-4.9.4-4.9ZM9.8 15.3V8.7l6 3.3-6 3.3Z"/></svg></a>
+          <a href="https://www.linkedin.com/company/milana-tours-and-safaris/" target="_blank" rel="noopener" aria-label="LinkedIn"><svg viewBox="0 0 24 24"><path d="M6.9 8.4H3.6V20h3.3V8.4ZM5.3 3.4a1.9 1.9 0 1 0 0 3.8 1.9 1.9 0 0 0 0-3.8ZM20.4 20h-3.3v-6.1c0-1.5-.5-2.5-1.8-2.5-1 0-1.6.7-1.9 1.3-.1.2-.1.6-.1.9V20H10s.1-10.8 0-11.9h3.3v1.7c.4-.7 1.2-1.7 3-1.7 2.2 0 3.9 1.4 3.9 4.5V20Z"/></svg></a>
+        </div>
+      </div>
+      <div>
+        <h5>Contact Info</h5>
+        <ul class="contact-list">
+          <li><svg viewBox="0 0 24 24"><path d="M12 2a7 7 0 0 0-7 7c0 5.2 7 13 7 13s7-7.8 7-13a7 7 0 0 0-7-7Zm0 9.5A2.5 2.5 0 1 1 12 6a2.5 2.5 0 0 1 0 5.5Z"/></svg> Surveyors Court, Woodvale Grove, Westlands – Nairobi, Kenya. P.O. Box 67833 – 00200</li>
+          <li><svg viewBox="0 0 24 24"><path d="M6.6 10.8c1.4 2.7 3.6 4.9 6.3 6.3l2.1-2.1c.3-.3.7-.4 1-.2 1.1.4 2.3.6 3.5.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1C11 21 3 13 3 4c0-.6.4-1 1-1h3.6c.6 0 1 .4 1 1 0 1.2.2 2.4.6 3.5.1.4 0 .8-.3 1l-2.3 2.3Z"/></svg> +254 100 009 185</li>
+          <li><svg viewBox="0 0 24 24"><path d="M20 4H4a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2V6a2 2 0 0 0-2-2Zm0 4-8 5-8-5V6l8 5 8-5Z"/></svg> info@milanatours.com</li>
+        </ul>
+      </div>
+      <div>
+        <h5>Tours</h5>
+        <ul class="links">
+          <li><a href="#destinations">Safaris</a></li>
+          <li><a href="#cruise">Cruise Tours</a></li>
+          <li><a href="#flights">Flight Bookings</a></li>
+        </ul>
+        <h5 style="margin-top:28px;">Quick Links</h5>
+        <ul class="links">
+          <li><a href="#about">About Us</a></li>
+          <li><a href="#contact">Work with Us</a></li>
+          <li><a href="#magazine">Magazine</a></li>
+        </ul>
+      </div>
+      <div>
+        <h5>Support</h5>
+        <ul class="links">
+          <li><a href="#contact">Contact Us</a></li>
+          <li><a href="#">FAQs</a></li>
+          <li><a href="#">Privacy Policy</a></li>
+          <li><a href="#">Terms and Conditions</a></li>
+        </ul>
+        <a href="https://wa.me/254100009185?text=Hello%20Milana%20Tours%2C%20I%27d%20like%20to%20start%20planning%20a%20trip."
+           target="_blank" rel="noopener" class="btn btn-wa" style="margin-top:14px;">Chat On WhatsApp</a>
+      </div>
+    </div>
+
+    <div class="accred-strip">
+      <span>TRA Accreditation: TRA/22/C01/64319</span>
+      <span>Member — Tour Operators Association</span>
+    </div>
+
+    <div class="footer-bottom">
+      <span>&copy; 2026 Milana Tours & Safaris. All Rights Reserved.</span>
+      <span>Nairobi, Kenya · Built for the journey ahead</span>
+    </div>
+  </div>
+</footer>
+
+<!-- ===== WhatsApp float ===== -->
+<a class="wa-float" href="https://wa.me/254100009185?text=Hello%20Milana%20Tours%2C%20I%27d%20like%20to%20enquire%20about%20a%20safari." target="_blank" rel="noopener" aria-label="Chat on WhatsApp">
+  <svg viewBox="0 0 24 24"><path d="M12 2a10 10 0 0 0-8.6 15L2 22l5.2-1.4A10 10 0 1 0 12 2Zm0 18a8 8 0 0 1-4.1-1.1l-.3-.2-3 .8.8-2.9-.2-.3A8 8 0 1 1 12 20Zm4.4-5.9c-.2-.1-1.4-.7-1.6-.8-.2-.1-.4-.1-.6.1-.2.2-.6.8-.8 1-.1.2-.3.2-.5.1-.2-.1-1-.4-1.9-1.2-.7-.6-1.2-1.4-1.3-1.6-.1-.2 0-.4.1-.5l.4-.4c.1-.1.2-.3.2-.4 0-.2 0-.4 0-.5s-.6-1.5-.8-2c-.2-.5-.4-.4-.6-.4h-.5c-.2 0-.5.1-.7.3-.2.2-.9.9-.9 2.2 0 1.3.9 2.6 1.1 2.8.1.2 1.9 2.9 4.6 4 .6.3 1.1.4 1.5.6.6.2 1.2.2 1.6.1.5-.1 1.4-.6 1.6-1.1.2-.5.2-1 .1-1.1-.1-.1-.2-.2-.4-.3Z"/></svg>
+</a>
+
+<!-- ===== Booking Modal ===== -->
+<div class="modal-overlay" id="modalOverlay">
+  <div class="modal">
+    <button class="modal-close" onclick="closeModal()">&times;</button>
+    <h3>Book This Tour</h3>
+    <p class="sub" id="modalTourName">Enter your tourist details and we'll confirm on WhatsApp.</p>
+
+    <label>Full Name</label>
+    <input type="text" id="mName" placeholder="Your full name">
+
+    <label>Email Address</label>
+    <input type="email" id="mEmail" placeholder="you@example.com">
+
+    <label>Phone Number</label>
+    <input type="tel" id="mPhone" placeholder="+254 7...">
+
+    <label>Preferred Travel Date</label>
+    <input type="date" id="mDate">
+
+    <label>Number of Tourists</label>
+    <select id="mPax">
+      <!-- 1 to 15 tourists -->
+    </select>
+
+    <label>Message</label>
+    <textarea id="mMsg" placeholder="Any special requests?"></textarea>
+
+    <button class="btn btn-wa" onclick="sendEnquiry()">Confirm Booking via WhatsApp</button>
+  </div>
+</div>
+
+<!-- ===== Tour Details Modal ===== -->
+<div class="modal-overlay" id="detailsOverlay">
+  <div class="modal detail-modal">
+    <div class="dimg">
+      <button class="dclose" onclick="closeDetails()">&times;</button>
+      <img id="dImg" src="" alt="">
+    </div>
+    <div class="dbody">
+      <div class="dcountry" id="dCountry">Safari</div>
+      <h3 id="dTitle">Tour Title</h3>
+      <div class="dmeta">
+        <span id="dDays">0 Days</span>
+        <span>Small Group &amp; Private Options</span>
+        <span>Fully Guided</span>
+      </div>
+      <p class="ddesc" id="dDesc"></p>
+      <ul class="dhighlights">
+        <li><span class="tick">&#10003;</span> Professional English-speaking driver-guide throughout</li>
+        <li><span class="tick">&#10003;</span> Accommodation and meals as specified in the itinerary</li>
+        <li><span class="tick">&#10003;</span> Park entry fees and game drives in a 4x4 safari vehicle</li>
+        <li><span class="tick">&#10003;</span> Airport / hotel transfers on arrival and departure</li>
+      </ul>
+      <div class="dprice-row">
+        <div class="dprice" id="dPrice">$0 <span>per person, sharing</span></div>
+      </div>
+      <div class="dbtns">
+        <button class="btn btn-line" style="border-color:var(--forest);" onclick="closeDetails()">Back</button>
+        <button class="btn btn-gold" id="dBookBtn" onclick="bookFromDetails()">Book Now</button>
+      </div>
+    </div>
+  </div>
+</div>
+
+<script>
+/* ===================== DATA ===================== */
+const TOURS = [
+  {c:'kenya', days:'6 days', title:'Ultimate 6 Days Maasai Mara, Lake Nakuru & Lake Naivasha Safari', price:'1,590', img:'https://commons.wikimedia.org/wiki/Special:FilePath/File:Wildebeest%20Migration%20Masai%20mara.jpg', url:'https://milanatours.com/package/ultimate-6-days-maasai-mara-lake-nakuru-lake-naivasha-safari/'},
+  {c:'kenya', days:'11 days', title:'11 Days Kenya and Tanzania Safari Adventure Mid-Luxury Package', price:'3,890', img:'https://commons.wikimedia.org/wiki/Special:FilePath/File:Ngorongoro%20Crater%20Panorama.jpg', url:'https://milanatours.com/package/11-days-best-of-kenya-and-tanzania-safari-adventure/'},
+  {c:'kenya', days:'7 days', title:'7 Days Maasai Mara, Serengeti, Ngorongoro, Tarangire and Amboseli Safari', price:'2,980', img:'https://commons.wikimedia.org/wiki/Special:FilePath/File:Lion%20in%20Ngorongoro%20Crater,%20Tanzania.jpg', url:'https://milanatours.com/package/7-days-maasai-mara-serengeti-ngorongoro-tarangire-and-amboseli-safari/'},
+  {c:'kenya', days:'11 days', title:'11 Days Kenya, Tanzania Safari and Zanzibar Beach Holiday', price:'3,850', img:'https://commons.wikimedia.org/wiki/Special:FilePath/File:White%20sandy%20beach%20at%20Nungwi,%20Zanzibar.jpg', url:'https://milanatours.com/package/11-days-kenya-tanzania-safari-and-zanzibar-beach-holiday/'},
+  {c:'kenya', days:'4 days', title:'4 Days Lamu Island Holiday Tour', price:'990', img:'https://commons.wikimedia.org/wiki/Special:FilePath/File:Nungwi-Beach-Zanzibar.jpg', url:'https://milanatours.com/package/4-days-lamu-island-holiday/'},
+  {c:'kenya', days:'8 days', title:'8 Days Ol Pejeta, Naivasha, Maasai Mara, Lake Nakuru & Amboseli Safari', price:'3,300', img:'https://commons.wikimedia.org/wiki/Special:FilePath/File:Flamingos,%20Lake%20Nakuru.jpg', url:'https://milanatours.com/package/8-days-ol-pejeta-naivasha-crescent-island-maasai-mara-lake-nakuru-amboseli-safari/'},
+  {c:'kenya', days:'12 days', title:'12-Day Tanzania & Kenya Safari: Tarangire, Ngorongoro, Serengeti, Maasai Mara & Arusha', price:'4,100', img:'https://commons.wikimedia.org/wiki/Special:FilePath/File:Mount%20Kilimanjaro.jpg', url:'https://milanatours.com/package/12-day-tanzania-kenya-safari-itinerary-tarangire-ngorongoro-serengeti-maasai-mara-lake-nakuru-naivasha-amboseli-arusha/'},
+  {c:'tanzania', days:'5 days', title:'5 Days Tarangire, Serengeti, Ngorongoro and Lake Manyara Group Joining Safari', price:'1,100', img:'https://commons.wikimedia.org/wiki/Special:FilePath/File:Ngorongoro%20crater%20landscape.jpg', url:'https://milanatours.com/package/5-days-group-tour-manyara-serengeti-ngorongoro-and-tarangire/'},
+  {c:'tanzania', days:'8 days', title:'8 Days Mt. Kilimanjaro Climbing', price:'2,800', img:'https://commons.wikimedia.org/wiki/Special:FilePath/File:Mt.%20Kilimanjaro%2012.2006.JPG', url:'https://milanatours.com/package/8-days-mt-kilimanjaro-climbing/'},
+  {c:'uganda', days:'4 days', title:'4 Days Kibale Chimpanzee Tracking & Bwindi Gorilla Trek Uganda Safari', price:'2,090', img:'https://commons.wikimedia.org/wiki/Special:FilePath/File:Mountain%20Gorilla,%20Bwindi,%20Uganda%20(16372469599).jpg', url:'https://milanatours.com/package/4-days-kibale-chimpanzee-tracking-bwindi-gorilla-trek-uganda-safari/'},
+  {c:'uganda', days:'9 days', title:'9 Days Murchison Falls, Queen Elizabeth, Lake Mburo & Entebbe Uganda Safari', price:'1,860', img:'https://commons.wikimedia.org/wiki/Special:FilePath/File:An%20elevated%20wide%20view%20of%20Murchison%20falls%20with%20a%20rainbow%20reflection.jpg', url:'https://milanatours.com/package/9-days-murchison-falls-queen-elizabeth-lake-mburo-entebbe-uganda-safari/'},
+  {c:'uganda', days:'16 days', title:'Ultimate 16-Day East Africa Safari: Kenya, Tanzania & Uganda Expedition', price:'11,425', img:'https://commons.wikimedia.org/wiki/Special:FilePath/File:Susa%20group,%20mountain%20gorilla.jpg', url:'https://milanatours.com/package/ultimate-15-day-east-africa-safari-kenya-tanzania-uganda-expedition/'},
+  {c:'uganda', days:'3 days', title:'3 Days Queen Elizabeth National Park Safari Uganda', price:'880', img:'https://commons.wikimedia.org/wiki/Special:FilePath/File:Bwindi.JPG', url:'https://milanatours.com/package/3-days-queen-elizabeth-national-park-safari-uganda/'},
+  {c:'uganda', days:'7 days', title:'7 Days Uganda Adventure Safari', price:'3,100', img:'https://commons.wikimedia.org/wiki/Special:FilePath/File:Mountain%20gorilla%20(Gorilla%20beringei%20beringei)%20eating.jpg', url:'https://milanatours.com/package/7-days-uganda-adventure-safari/'},
+  {c:'uganda', days:'9 days', title:'9 Days Best of Uganda Safari', price:'3,500', img:'https://commons.wikimedia.org/wiki/Special:FilePath/File:A%20wider%20elevated%20view%20of%20Murchison%20falls%20with%20a%20rainbow%20reflection%20and%20some%20vegetation.jpg', url:'https://milanatours.com/package/9-days-best-of-uganda-safari/'},
+  {c:'other-africa', days:'9 days', title:'9 Days Namibia Luxury Safari Tour', price:'5,200', img:'https://commons.wikimedia.org/wiki/Special:FilePath/File:Dead%20Vlei,%20Sossusvlei,%20Namibia,%202018-08-06,%20DD%20018-033%20PAN.jpg', url:'https://milanatours.com/package/9-days-namibia-luxury-safari-tour/'},
+  {c:'other-africa', days:'10 days', title:'10 Days Zimbabwe Safari Tour', price:'2,500', img:'https://commons.wikimedia.org/wiki/Special:FilePath/File:Victoria%20Falls,%20Zimbabwe%2005.jpg', url:'https://milanatours.com/package/10-days-zimbabwe-safari-tour/'},
+  {c:'other-africa', days:'12 days', title:'12 Days Windhoek, Sossusvlei, Swakopmund, Damaraland and Etosha Namibia Safari', price:'3,850', img:'https://commons.wikimedia.org/wiki/Special:FilePath/File:Dead%20Vlei,%20Sossusvlei,%20Namibia,%202018-08-06,%20DD%20018-033%20PAN.jpg', url:'https://milanatours.com/package/12-days-windhoek-sossusvlei-swakopmund-damaraland-and-etosha-namibia-safari/'},
+  {c:'other-africa', days:'8 days', title:'8 Days South Africa Signature Tour & Adventure Package', price:'1,450', img:'https://commons.wikimedia.org/wiki/Special:FilePath/File:Lion%20(Panthera%20leo)%20male%206y.jpg', url:'https://milanatours.com/package/8-days-south-africa-signature-tour-adventure-package/'},
+  {c:'other-africa', days:'3 days', title:'3 Days Nyungwe National Park Chimpanzee Trek & Canopy Walk Tour Rwanda', price:'1,380', img:'https://commons.wikimedia.org/wiki/Special:FilePath/File:Susa%20group,%20mountain%20gorilla.jpg', url:'https://milanatours.com/package/3-days-nyungwe-national-park-chimpanzee-trek-canopy-walk-tour-rwanda/'},
+  {c:'other-africa', days:'3 days', title:'3 Days Akagera National Park Safari Rwanda', price:'1,450', img:'https://commons.wikimedia.org/wiki/Special:FilePath/File:Impala%20in%20Akagera%20National%20Park.jpg', url:'https://milanatours.com/package/3-days-akagera-national-park-safari-rwanda/'}
+];
+
+const COUNTRY_LABEL = {kenya:'Kenya', tanzania:'Tanzania', uganda:'Uganda', 'other-africa':'Rest of Africa'};
+
+/* Give every tour a stable index so we can look it up for the details modal */
+TOURS.forEach((t,i)=>{ t.idx = i; });
+
+/* ===================== CURRENCY ===================== */
+/* Indicative rates vs USD — approximate market rates, for guidance only. */
+const CURRENCY_RATES = { USD: 1, KES: 129, UGX: 3700, TZS: 2650 };
+const CURRENCY_SYMBOLS = { USD: '$', KES: 'KSh', UGX: 'USh', TZS: 'TSh' };
+let currentCurrency = (function(){
+  try{ return localStorage.getItem('milana_currency') || 'USD'; }catch(e){ return 'USD'; }
+})();
+
+function toNumber(priceStr){
+  return parseFloat(String(priceStr).replace(/,/g,'')) || 0;
+}
+
+function formatPrice(priceStr){
+  const usd = toNumber(priceStr);
+  const rate = CURRENCY_RATES[currentCurrency] || 1;
+  const converted = usd * rate;
+  const symbol = CURRENCY_SYMBOLS[currentCurrency] || '$';
+  const decimals = currentCurrency === 'USD' ? 0 : 0;
+  const formatted = converted.toLocaleString('en-US', {maximumFractionDigits:decimals});
+  return `${symbol} ${formatted}`;
+}
+
+function setCurrency(code){
+  currentCurrency = CURRENCY_RATES[code] ? code : 'USD';
+  try{ localStorage.setItem('milana_currency', currentCurrency); }catch(e){}
+  const sel = document.getElementById('currencySelect');
+  if(sel) sel.value = currentCurrency;
+  refreshCurrentGrids();
+}
+
+function refreshCurrentGrids(){
+  document.getElementById('recommendedGrid').innerHTML = TOURS.slice(0,7).map(tourCard).join('');
+  const activeBtn = document.querySelector('#countryTabs button.active');
+  const c = activeBtn ? activeBtn.dataset.c : 'kenya';
+  renderCountryGrid(c, countryShowAll);
+}
+
+/* ===================== TOUR CARDS ===================== */
+function tourCard(t){
+  return `
+  <div class="tour-card">
+    <div class="thumb"><img src="${t.img}" alt="${t.title}" loading="lazy"><span class="days">${t.days}</span></div>
+    <div class="body">
+      <div class="country">${COUNTRY_LABEL[t.c]} Safari</div>
+      <h4>${t.title}</h4>
+      <div class="price-row">
+        <div class="price">${formatPrice(t.price)} <span>/ person</span></div>
+        <a class="explore-link" href="javascript:void(0)" onclick="openDetails(${t.idx})">Explore &rarr;</a>
+      </div>
+      <button class="btn btn-gold" style="width:100%; justify-content:center; margin-top:12px;" onclick="openModal(${JSON.stringify(t.title)}, ${t.idx})">Book Now</button>
+    </div>
+  </div>`;
+}
+
+/* Recommended = first 7 */
+document.getElementById('recommendedGrid').innerHTML = TOURS.slice(0,7).map(tourCard).join('');
+
+/* Country grid */
+let countryShowAll = false;
+function renderCountryGrid(c, showAll){
+  const list = TOURS.filter(t=>t.c===c);
+  const shown = showAll ? list : list.slice(0,8);
+  document.getElementById('countryGrid').innerHTML = shown.map(tourCard).join('');
+  const btn = document.getElementById('countryViewAll');
+  if(list.length <= 8){
+    btn.style.display = 'none';
+  } else {
+    btn.style.display = 'inline-flex';
+    btn.textContent = showAll ? `Show Fewer ${COUNTRY_LABEL[c]} Safari Deals` : `View All ${COUNTRY_LABEL[c]} Safari Deals`;
+  }
+}
+function selectCountry(c){
+  document.querySelectorAll('#countryTabs button').forEach(b=>b.classList.toggle('active', b.dataset.c===c));
+  countryShowAll = false;
+  renderCountryGrid(c, countryShowAll);
+}
+function viewAllCountry(){
+  const activeBtn = document.querySelector('#countryTabs button.active');
+  const c = activeBtn ? activeBtn.dataset.c : 'kenya';
+  countryShowAll = !countryShowAll;
+  renderCountryGrid(c, countryShowAll);
+  if(!countryShowAll){
+    document.getElementById('destinations').scrollIntoView({behavior:'smooth', block:'start'});
+  }
+}
+document.querySelectorAll('#countryTabs button').forEach(b=>{
+  b.addEventListener('click', ()=>selectCountry(b.dataset.c));
+});
+selectCountry('kenya');
+
+/* Sync currency dropdown with saved preference on load */
+(function(){
+  const sel = document.getElementById('currencySelect');
+  if(sel) sel.value = currentCurrency;
+})();
+
+/* Search widget: filter + scroll */
+function runSearch(){
+  const dest = document.getElementById('fDestination').value || 'kenya';
+  selectCountry(dest);
+  document.getElementById('destinations').scrollIntoView({behavior:'smooth', block:'start'});
+}
+
+/* ===================== HERO SLIDER ===================== */
+const slides = document.querySelectorAll('.hero-slide');
+const texts = document.querySelectorAll('.hero-slide-text');
+const dotsWrap = document.getElementById('heroDots');
+let current = 0;
+slides.forEach((_,i)=>{
+  const d = document.createElement('button');
+  d.style.cssText = 'width:9px;height:9px;border-radius:50%;border:1px solid rgba(255,255,255,0.7);background:'+(i===0?'#C89B3C':'transparent');
+  d.addEventListener('click', ()=>goToSlide(i));
+  dotsWrap.appendChild(d);
+});
+function goToSlide(i){
+  slides[current].classList.remove('active');
+  texts[current].classList.remove('active');
+  dotsWrap.children[current].style.background = 'transparent';
+  current = (i+slides.length)%slides.length;
+  slides[current].classList.add('active');
+  texts[current].classList.add('active');
+  dotsWrap.children[current].style.background = '#C89B3C';
+}
+function shiftSlide(dir){ goToSlide(current+dir); }
+setInterval(()=>shiftSlide(1), 6500);
+
+/* ===================== MOBILE NAV ===================== */
+function toggleMobileNav(open){
+  document.getElementById('mnav').classList.toggle('open', open);
+  document.getElementById('mnavOverlay').classList.toggle('open', open);
+}
+
+/* ===================== BOOKING MODAL ===================== */
+let activeTourName = 'this tour';
+
+/* Populate Number of Tourists dropdown: 1 to 15 */
+(function populatePax(){
+  const sel = document.getElementById('mPax');
+  for(let i=1;i<=15;i++){
+    const opt = document.createElement('option');
+    opt.value = i;
+    opt.textContent = i===1 ? '1 Tourist' : `${i} Tourists`;
+    sel.appendChild(opt);
+  }
+})();
+
+let activeTourIdx = null;
+
+function openModal(name, idx){
+  activeTourName = name || 'this tour';
+  activeTourIdx = (typeof idx === 'number') ? idx : null;
+  document.getElementById('modalTourName').textContent = `Booking: ${activeTourName}`;
+  document.getElementById('modalOverlay').classList.add('open');
+  closeDetails();
+}
+function closeModal(){ document.getElementById('modalOverlay').classList.remove('open'); }
+document.getElementById('modalOverlay').addEventListener('click', e=>{ if(e.target.id==='modalOverlay') closeModal(); });
+
+function sendEnquiry(){
+  const name = document.getElementById('mName').value || 'A guest';
+  const email = document.getElementById('mEmail').value || 'Not provided';
+  const phone = document.getElementById('mPhone').value || 'Not provided';
+  const date = document.getElementById('mDate').value || 'flexible dates';
+  const pax = document.getElementById('mPax').value || '1';
+  const msg = document.getElementById('mMsg').value || 'None';
+  const paxLabel = pax === '1' ? '1 tourist' : `${pax} tourists`;
+
+  const tour = (activeTourIdx !== null) ? TOURS[activeTourIdx] : null;
+  const priceLine = tour ? `Price: ${formatPrice(tour.price)} per person (${currentCurrency})\n` : '';
+
+  const text = encodeURIComponent(
+    `Hello Milana Tours, I'd like to confirm a booking.\n\n`+
+    `Tour: ${activeTourName}\n`+
+    priceLine+
+    `Name: ${name}\n`+
+    `Email: ${email}\n`+
+    `Phone: ${phone}\n`+
+    `Travel Date: ${date}\n`+
+    `Number of Tourists: ${paxLabel}\n`+
+    `Message: ${msg}`
+  );
+  window.open(`https://wa.me/254100009185?text=${text}`, '_blank');
+  closeModal();
+}
+
+/* ===================== TOUR DETAILS MODAL ===================== */
+function buildDescription(t){
+  const countryName = COUNTRY_LABEL[t.c];
+  return `Set out on ${t.title.replace(/^\d+\s*[- ]?\s*days?\s*/i,'').replace(/^\d+\s*[- ]?\s*day\s*/i,'')}, a ${t.days} journey through some of ${countryName === 'Rest of Africa' ? 'Africa' : countryName}'s most rewarding wildlife and scenic areas. This itinerary is thoughtfully paced across budget, mid-range and luxury options, with comfortable road transfers, knowledgeable guiding and time built in to properly enjoy each stop, whether that means slow game drives, forest walks, cultural visits or beach time. Milana Tours will tailor accommodation, pace and activities to suit how you like to travel, and our consultants are on hand throughout to fine-tune the plan before you go.`;
+}
+
+function openDetails(idx){
+  const t = TOURS[idx];
+  if(!t) return;
+  document.getElementById('dImg').src = t.img;
+  document.getElementById('dImg').alt = t.title;
+  document.getElementById('dCountry').textContent = `${COUNTRY_LABEL[t.c]} Safari`;
+  document.getElementById('dTitle').textContent = t.title;
+  document.getElementById('dDays').textContent = t.days;
+  document.getElementById('dDesc').textContent = buildDescription(t);
+  document.getElementById('dPrice').innerHTML = `${formatPrice(t.price)} <span>per person, sharing</span>`;
+  document.getElementById('dBookBtn').setAttribute('data-idx', idx);
+  document.getElementById('detailsOverlay').classList.add('open');
+}
+function closeDetails(){ document.getElementById('detailsOverlay').classList.remove('open'); }
+document.getElementById('detailsOverlay').addEventListener('click', e=>{ if(e.target.id==='detailsOverlay') closeDetails(); });
+
+function bookFromDetails(){
+  const idx = parseInt(document.getElementById('dBookBtn').getAttribute('data-idx'), 10);
+  const t = TOURS[idx];
+  if(!t) return;
+  closeDetails();
+  openModal(t.title, idx);
+}
+</script>
+</body>
+</html>
