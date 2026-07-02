@@ -936,6 +936,25 @@
     <h3>Book This Tour</h3>
     <p class="sub" id="modalTourName">Enter your tourist details and we'll confirm on WhatsApp.</p>
 
+    <div id="mPriceBox" class="price-box" style="display:none; background:var(--cream); border:1px solid var(--line); border-radius:4px; padding:14px 16px; margin-bottom:6px;">
+      <div style="display:flex; justify-content:space-between; align-items:center; gap:12px; flex-wrap:wrap;">
+        <div>
+          <div style="font-size:11px; text-transform:uppercase; letter-spacing:0.08em; color:var(--ink-soft); font-weight:700;">Price per person</div>
+          <div id="mPriceValue" style="font-family:'Fraunces',serif; font-size:22px; color:var(--forest); font-weight:600; margin-top:2px;">—</div>
+        </div>
+        <div style="min-width:150px;">
+          <label style="margin:0 0 6px;">Currency</label>
+          <select id="mCurrency" onchange="updateModalPrice()">
+            <option value="USD">USD - US Dollar</option>
+            <option value="KES">KSH - Kenyan Shilling</option>
+            <option value="UGX">UGX - Ugandan Shilling</option>
+            <option value="TZS">TZS - Tanzanian Shilling</option>
+          </select>
+        </div>
+      </div>
+      <div id="mPriceNote" style="font-size:11.5px; color:var(--ink-soft); margin-top:8px;"></div>
+    </div>
+
     <label>Full Name</label>
     <input type="text" id="mName" placeholder="Your full name">
 
@@ -1036,14 +1055,17 @@ function toNumber(priceStr){
   return parseFloat(String(priceStr).replace(/,/g,'')) || 0;
 }
 
-function formatPrice(priceStr){
+function formatPriceIn(code, priceStr){
   const usd = toNumber(priceStr);
-  const rate = CURRENCY_RATES[currentCurrency] || 1;
+  const rate = CURRENCY_RATES[code] || 1;
   const converted = usd * rate;
-  const symbol = CURRENCY_SYMBOLS[currentCurrency] || '$';
-  const decimals = currentCurrency === 'USD' ? 0 : 0;
-  const formatted = converted.toLocaleString('en-US', {maximumFractionDigits:decimals});
+  const symbol = CURRENCY_SYMBOLS[code] || '$';
+  const formatted = converted.toLocaleString('en-US', {maximumFractionDigits:0});
   return `${symbol} ${formatted}`;
+}
+
+function formatPrice(priceStr){
+  return formatPriceIn(currentCurrency, priceStr);
 }
 
 function setCurrency(code){
@@ -1073,10 +1095,26 @@ function tourCard(t){
         <div class="price">${formatPrice(t.price)} <span>/ person</span></div>
         <a class="explore-link" href="javascript:void(0)" onclick="openDetails(${t.idx})">Explore &rarr;</a>
       </div>
-      <button class="btn btn-gold" style="width:100%; justify-content:center; margin-top:12px;" onclick="openModal(${JSON.stringify(t.title)}, ${t.idx})">Book Now</button>
+      <button class="btn btn-gold" data-book-idx="${t.idx}" style="width:100%; justify-content:center; margin-top:12px;">Book Now</button>
     </div>
   </div>`;
 }
+
+/* Event delegation for Book Now buttons — avoids attribute-quoting issues
+   with tour titles that contain quotes, ampersands, etc. */
+function bindBookDelegation(containerId){
+  const el = document.getElementById(containerId);
+  el.addEventListener('click', function(e){
+    const btn = e.target.closest('[data-book-idx]');
+    if(!btn || !el.contains(btn)) return;
+    const idx = parseInt(btn.getAttribute('data-book-idx'), 10);
+    const t = TOURS[idx];
+    if(!t) return;
+    openModal(t.title, idx);
+  });
+}
+bindBookDelegation('recommendedGrid');
+bindBookDelegation('countryGrid');
 
 /* Recommended = first 7 */
 document.getElementById('recommendedGrid').innerHTML = TOURS.slice(0,7).map(tourCard).join('');
@@ -1176,8 +1214,26 @@ function openModal(name, idx){
   activeTourName = name || 'this tour';
   activeTourIdx = (typeof idx === 'number') ? idx : null;
   document.getElementById('modalTourName').textContent = `Booking: ${activeTourName}`;
+  const curSel = document.getElementById('mCurrency');
+  if(curSel) curSel.value = currentCurrency;
+  updateModalPrice();
   document.getElementById('modalOverlay').classList.add('open');
   closeDetails();
+}
+
+function updateModalPrice(){
+  const box = document.getElementById('mPriceBox');
+  const tour = (activeTourIdx !== null) ? TOURS[activeTourIdx] : null;
+  if(!tour){ if(box) box.style.display = 'none'; return; }
+  const code = document.getElementById('mCurrency').value || 'USD';
+  document.getElementById('mPriceValue').textContent = `${formatPriceIn(code, tour.price)} / person`;
+  const usd = toNumber(tour.price);
+  const otherLines = Object.keys(CURRENCY_RATES)
+    .filter(c => c !== code)
+    .map(c => `${CURRENCY_SYMBOLS[c]} ${(usd*CURRENCY_RATES[c]).toLocaleString('en-US',{maximumFractionDigits:0})}`)
+    .join('  •  ');
+  document.getElementById('mPriceNote').textContent = `Also: ${otherLines}`;
+  box.style.display = 'block';
 }
 function closeModal(){ document.getElementById('modalOverlay').classList.remove('open'); }
 document.getElementById('modalOverlay').addEventListener('click', e=>{ if(e.target.id==='modalOverlay') closeModal(); });
@@ -1192,7 +1248,9 @@ function sendEnquiry(){
   const paxLabel = pax === '1' ? '1 tourist' : `${pax} tourists`;
 
   const tour = (activeTourIdx !== null) ? TOURS[activeTourIdx] : null;
-  const priceLine = tour ? `Price: ${formatPrice(tour.price)} per person (${currentCurrency})\n` : '';
+  const mCurSel = document.getElementById('mCurrency');
+  const bookingCurrency = mCurSel ? (mCurSel.value || 'USD') : currentCurrency;
+  const priceLine = tour ? `Price: ${formatPriceIn(bookingCurrency, tour.price)} per person (${bookingCurrency})\n` : '';
 
   const text = encodeURIComponent(
     `Hello Milana Tours, I'd like to confirm a booking.\n\n`+
